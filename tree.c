@@ -107,9 +107,6 @@ int getHeight(node* agac){
 
 int main() {
     node* root = NULL;
-
-    // 1. Veri Ekleme (ekle fonksiyonu testi)
-    // Karışık ekleyelim ki ağaç düzgün oluşsun
     root = ekle(root, 50);
     root = ekle(root, 30);
     root = ekle(root, 70);
@@ -118,16 +115,16 @@ int main() {
     root = ekle(root, 60);
     root = ekle(root, 80);
 
-    // 2. Ağacı Dolaşma (In-order: Küçükten büyüğe sıralı vermeli)
+
     printf("Agac icindeki sayilar (In-order): ");
     dolas(root);
     printf("\n");
 
-    // 3. Max ve Min Bulma
+
     printf("En buyuk deger: %d\n", max(root));
     printf("En kucuk deger: %d\n", min(root));
 
-    // 4. Arama Yapma (bul fonksiyonu testi)
+
     int aranan = 40;
     if (bul(root, aranan) == 1) {
         printf("%d degeri agacta bulundu.\n", aranan);
